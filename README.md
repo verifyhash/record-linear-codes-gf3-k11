@@ -1,10 +1,12 @@
 # Four New Record Ternary Linear Codes over GF(3) of Dimension 11: `[223, 11, 135]_3`, `[211, 11, 126]_3`, `[197, 11, 116]_3`, and `[187, 11, 109]_3`
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135753.svg)](https://doi.org/10.5281/zenodo.25135753)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Explicit $11 \times n$ generator matrices, compact algebraic trace-code specifications, and standalone exhaustive verifiers for **four new ternary linear error-correcting codes** over $\mathbb{F}_3 = \mathbb{Z}/3\mathbb{Z}$ of dimension $k = 11$—**`[223, 11, 135]_3`**, **`[211, 11, 126]_3`**, **`[197, 11, 116]_3`**, and **`[187, 11, 109]_3`**—each strictly improving a 22-to-23-year-old lower bound in **Markus Grassl's `codetables.de`** (prior entries last modified `2003-11-25` and `2004-08-22`, checked live `2026-12-12`) by **`+1`**.
 
-All four record codes are constructed by **pure coordinate puncturing** of the canonical Construction X parent code **`[243, 11, 153]_3`** (built from the cyclic ternary BCH code `[242, 11, 152]_3`, its cyclic subcode `[242, 10, 153]_3`, and `[1, 1, 1]_3`; included for full reproducibility and **not** claimed as a new record), using multi-start greedy + 1-opt swap puncturing. Notably, **`[211, 11, 126]_3`** and **`[197, 11, 116]_3`** retain the Construction X coordinate (`col 242`) of `[243, 11, 153]_3`, whereas **`[223, 11, 135]_3`** and **`[187, 11, 109]_3`** delete `col 242` and are therefore also pure puncturings of the classical cyclic BCH code `[242, 11, 152]_3` directly.
+All four record codes are constructed by **pure coordinate puncturing** of the canonical Construction X parent code **`[243, 11, 153]_3`** (built from the cyclic ternary BCH code `[242, 11, 152]_3`, its cyclic subcode `[242, 10, 153]_3`, and `[1, 1, 1]_3`; included for full reproducibility and **not** claimed as a new record) at explicitly specified coordinate subsets. Notably, **`[211, 11, 126]_3`** and **`[197, 11, 116]_3`** retain the Construction X coordinate (`col 242`) of `[243, 11, 153]_3`, whereas **`[223, 11, 135]_3`** and **`[187, 11, 109]_3`** delete `col 242` and are therefore also pure puncturings of the classical cyclic BCH code `[242, 11, 152]_3` directly.
 
 Every claimed minimum Hamming distance $d$ and exact nonzero minimum-weight multiplicity $A_d$ (divisible by $q - 1 = 2$) is **100% exhaustively verified** directly on the explicit $11 \times n$ generator matrix across **all** $3^{11} - 1 = 177,146$ nonzero codewords ($88,573$ projective codewords). None of these four codes is claimed to be globally optimal; every verified distance remains strictly below the corresponding `codetables.de` upper bound.
 
