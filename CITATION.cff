@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these GF(3) linear codes or generator matrices, please cite this release."
+title: "Four New Record Ternary Linear Codes over GF(3) of Dimension 11: [223, 11, 135]_3, [211, 11, 126]_3, [197, 11, 116]_3, and [187, 11, 109]_3"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+authors:
+  - name: "VerifyHash"
+repository-code: "https://github.com/verifyhash/record-linear-codes-gf3-k11"
+keywords:
+  - coding theory
+  - linear codes
+  - GF(3)
+  - ternary codes
+  - BCH codes
+  - Construction X
+  - minimum distance
+  - codetables.de

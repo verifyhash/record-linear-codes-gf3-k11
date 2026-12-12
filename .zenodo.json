@@ -1,0 +1,23 @@
+{
+  "title": "Four New Record Ternary Linear Codes over GF(3) of Dimension 11: [223, 11, 135]_3, [211, 11, 126]_3, [197, 11, 116]_3, and [187, 11, 109]_3",
+  "upload_type": "dataset",
+  "description": "Explicit 11 x n generator matrices, compact algebraic trace specifications over GF(3^5), and standalone exhaustive pure-Python, C++20, SageMath, and Magma verifiers (checking all 3^11 - 1 = 177,146 nonzero codewords) for four new record ternary linear codes over GF(3) of dimension 11: [223, 11, 135]_3 (improving live codetables.de 134 -> 135, prior 2003-11-25, A_135 = 276), [211, 11, 126]_3 (125 -> 126, prior 2004-08-22, A_126 = 222), [197, 11, 116]_3 (115 -> 116, prior 2004-08-22, A_116 = 168), and [187, 11, 109]_3 (108 -> 109, prior 2004-08-22, A_109 = 132), obtained via multi-start greedy + 1-opt swap puncturing of the Construction X parent code [243, 11, 153]_3 (included for reproducibility).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "keywords": [
+    "coding theory",
+    "linear codes",
+    "GF(3)",
+    "ternary codes",
+    "BCH codes",
+    "Construction X",
+    "minimum distance",
+    "codetables.de"
+  ],
+  "license": "mit",
+  "version": "1.0.0"
+}
